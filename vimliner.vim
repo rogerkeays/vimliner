@@ -89,6 +89,7 @@ autocmd FileType vimliner noremap <C-j> ddp
 autocmd FileType vimliner noremap <C-k> ddkP
 autocmd FileType vimliner noremap <C-a> $<C-a>
 autocmd FileType vimliner noremap <C-x> $<C-x>
+autocmd FileType vimliner noremap o o <BS>
 
 " open a new fold when the indent level increases
 function! VimlinerFold(lnum)
