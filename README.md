@@ -35,16 +35,16 @@ Since version 1.3, Vimliner includes the query functions below. The query result
 
 The Action list is sorted by priority and duration (longest first).
 
-Actions are defined with additional metadata separated by a colon. The format is `priority.[duration].[date]`, where priority is a number from 1-5 (the highest priority being 1), the duration is a time in minutes, and the date is `YYYYMMDD` or `YYYYMMDD_HHMM`. E.g.
+Actions are defined with additional metadata separated by a pipe. The format is `priority[.duration][.date]`, where priority is a number from 1-5 (the highest priority being 1), the duration is a time in minutes, and the date is `YYYYMMDD` or `YYYYMMDD_HHMM`. E.g.
 
-    release vimliner : 2
-    release vimliner : 2.120
-    release vimliner : 2.120.20260723
+    release vimliner | 2
+    release vimliner | 2.120
+    release vimliner | 2.120.20260723
 
 Habits (repeating actions) can be defined by placing the frequency in brackets after the action. This value is not read by vimliner, but is used for syntax highlighting and is useful for planning.
 
-    stretch (every day) : 1.15.20241120
-    cook a hot meal (every day) : 1.45.20241120_1900
+    stretch (every day) | 1.15.20241120
+    cook a hot meal (every day) | 1.45.20241120_1900
 
 As you complete habits, you must update the next repetition date by hand (`CTRL-A` helps) and rerun the `:Actions` query.
 
